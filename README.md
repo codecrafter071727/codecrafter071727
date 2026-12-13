@@ -53,15 +53,15 @@ One accountable engineer from first commit to live release: architecture, backen
 
 ---
 
-## Client work
+## Experience
 
-<table width="100%">
-  <tr><th align="left" width="200" valign="top"><a href="https://goorderly.in">GoOrderly</a></th><td>Complete restaurant ecosystem: POS, admin panel and backend built to work as one system</td></tr>
-  <tr><th align="left" width="200" valign="top">Milcki Marte</th><td>Digital platform for a grocery brand: customer apps, backend systems and internal ops tools</td></tr>
-  <tr><th align="left" width="200" valign="top"><a href="https://tokajofoods.com">Tokajo Foods</a></th><td>Four production mobile apps for a food ordering and delivery business</td></tr>
-  <tr><th align="left" width="200" valign="top">Webdesino</th><td>Low-latency trading backend in Go, handling real-time market data and order flow</td></tr>
-  <tr><th align="left" width="200" valign="top">Sapphire Broking</th><td>Full-stack systems for a live stock-broking and trading platform</td></tr>
-  <tr><th align="left" width="200" valign="top"><a href="https://scalewith.tech">ScaleWithTech</a></th><td>Product studio I co-founded: websites, apps and business systems for clients worldwide</td></tr>
+<table>
+  <tr><td valign="top" nowrap>Nov 2026 – Present</td><td valign="top"><b><a href="https://milckimarte.com">Milcki Marte</a></b><br/><sub>Software Engineer · Freelance</sub></td><td valign="top">Quick-commerce platform: customer, rider, warehouse and admin apps working as one system</td></tr>
+  <tr><td valign="top" nowrap>Nov 2026 – Present</td><td valign="top"><b><a href="https://goorderly.in">GoOrderly</a></b><br/><sub>Software Development Engineer · Freelance</sub></td><td valign="top">Restaurant ecosystem: POS, admin panel and backend built as one platform</td></tr>
+  <tr><td valign="top" nowrap>Jul 2026 – Present</td><td valign="top"><b><a href="https://tokajofoods.com">Tokajo Foods</a></b><br/><sub>Software Engineer · Internship</sub></td><td valign="top">Food ordering and delivery platform: 4 connected apps for customers, restaurants, riders and operations</td></tr>
+  <tr><td valign="top" nowrap>Jul 2026 – Present</td><td valign="top"><b><a href="https://scalewith.tech">ScaleWithTech</a></b><br/><sub>Co-Founder</sub></td><td valign="top">Product engineering studio for founders and businesses, with 30+ client projects delivered</td></tr>
+  <tr><td valign="top" nowrap>Jun – Sep 2026</td><td valign="top"><b>Webdesino</b><br/><sub>Back End Developer · Internship</sub></td><td valign="top">Complete backend of a trading platform in Go: option chains, market data, orders and transactions</td></tr>
+  <tr><td valign="top" nowrap>Jul – Sep 2025</td><td valign="top"><b>Sapphire</b><br/><sub>Full Stack Engineer · Internship</sub></td><td valign="top">Stock-broking platform: NSE and BSE market data, watchlists, charts, portfolio and orders in Next.js</td></tr>
 </table>
 
 ---
@@ -127,6 +127,8 @@ One accountable engineer from first commit to live release: architecture, backen
 
 If you have a product that needs building, or you're hiring for a full-stack or mobile role, I'd like to hear about it.
 
-**Email:** [anshulbhathija966@gmail.com](mailto:anshulbhathija966@gmail.com)  
-**LinkedIn:** [linkedin.com/in/anshulbhathija](https://www.linkedin.com/in/anshulbhathija/)  
-**Portfolio:** [anshulbhathija.dev](https://anshulbhathija.dev)
+<table>
+  <tr><th align="left">Email</th><td><a href="mailto:anshulbhathija966@gmail.com">anshulbhathija966@gmail.com</a></td></tr>
+  <tr><th align="left">LinkedIn</th><td><a href="https://www.linkedin.com/in/anshulbhathija/">linkedin.com/in/anshulbhathija</a></td></tr>
+  <tr><th align="left">Portfolio</th><td><a href="https://anshulbhathija.dev">anshulbhathija.dev</a></td></tr>
+</table>
