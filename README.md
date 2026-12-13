@@ -106,9 +106,29 @@ One accountable engineer from first commit to live release: architecture, backen
 
 ## How I work
 
-- **End to end ownership:** one accountable engineer from architecture to live release
-- **Built for the people who run it:** backends, admin tools and data models that hold up in production, not just a polished front end
-- **Clear communication:** straightforward updates and realistic timelines
+<table width="100%">
+  <tr><th align="left" valign="top" width="200">Ownership</th><td>One accountable engineer from architecture to deployment, with no hand-offs between design, backend, mobile and release.</td></tr>
+  <tr><th align="left" valign="top" width="200">Built for operations</th><td>Backends, admin tools and data models designed for the people who run the business every day, not only the customer-facing screens.</td></tr>
+  <tr><th align="left" valign="top" width="200">Production standard</th><td>Secure, maintainable code and services built to keep working under real traffic, not just to pass a demo.</td></tr>
+  <tr><th align="left" valign="top" width="200">Clear communication</th><td>Plain-language updates, realistic timelines and no surprises about scope or cost.</td></tr>
+</table>
+
+**A typical engagement**
+
+<table width="100%">
+  <tr>
+    <th align="center" width="25%">01<br/>Scope</th>
+    <th align="center" width="25%">02<br/>Proposal</th>
+    <th align="center" width="25%">03<br/>Build</th>
+    <th align="center" width="25%">04<br/>Launch and support</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><sub>A short call to understand your goals, users and constraints.</sub></td>
+    <td align="center" valign="top"><sub>A written scope with timeline and cost before any work starts.</sub></td>
+    <td align="center" valign="top"><sub>Regular progress updates, with working builds you can review along the way.</sub></td>
+    <td align="center" valign="top"><sub>Deployment, handover, and fixes and improvements after release.</sub></td>
+  </tr>
+</table>
 
 ---
 
