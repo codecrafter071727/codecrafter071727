@@ -1,34 +1,16 @@
-<h1 align="center">Anshul Bhathija</h1>
-
-<h3 align="center">Full-Stack & Mobile App Developer &nbsp;·&nbsp; Co-Founder, ScaleWithTech</h3>
-
 <p align="center">
-  I build web apps, mobile apps and backends for founders and businesses,<br/>
-  and take them from idea to production.
+  <img src="https://raw.githubusercontent.com/codecrafter071727/codecrafter071727/main/assets/header.svg" alt="Anshul Bhathija, Full-Stack and Mobile App Developer, Co-Founder of ScaleWithTech" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Senior%20Remote%20Roles-2ea44f?style=for-the-badge" alt="Open to freelance and senior remote roles"/>
+  <a href="https://anshulbhathija.dev"><img src="https://img.shields.io/badge/Portfolio-anshulbhathija.dev-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/anshulbhathija/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:anshulbhathija966@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <p align="center">
-  <a href="https://anshulbhathija.dev"><img src="https://img.shields.io/badge/Portfolio-anshulbhathija.dev-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/anshulbhathija/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:anshulbhathija966@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://scalewith.tech"><img src="https://img.shields.io/badge/ScaleWithTech-scalewith.tech-111111?style=for-the-badge" alt="ScaleWithTech"/></a>
+  <img src="https://raw.githubusercontent.com/codecrafter071727/codecrafter071727/main/assets/stats.svg" alt="30+ projects delivered, 5 industries, 4 production mobile apps for one client, 10+ microservices, 500+ commits in a single month" width="100%"/>
 </p>
-
-<br/>
-
-<table align="center">
-  <tr>
-    <td align="center" width="170"><h2>30+</h2>projects delivered<br/>for clients</td>
-    <td align="center" width="170"><h2>5</h2>industries<br/>food-tech, retail,<br/>trading, healthcare, AI</td>
-    <td align="center" width="170"><h2>4</h2>production mobile<br/>apps for one client</td>
-    <td align="center" width="170"><h2>10+</h2>microservices<br/>built and shipped</td>
-    <td align="center" width="170"><h2>500+</h2>commits in a<br/>single month</td>
-  </tr>
-</table>
 
 ---
 
