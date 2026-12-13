@@ -34,7 +34,7 @@
 
 ## What I do
 
-| | |
+| Area | What I build |
 | --- | --- |
 | **Web products** | SaaS platforms, dashboards and client websites in Next.js, React and Node.js |
 | **Mobile apps** | Android and iOS apps in React Native, built to production standard |
