@@ -83,41 +83,24 @@ One accountable engineer from first commit to live release: architecture, backen
 
 ## Tech stack
 
-**Languages**
-<br/>
-<img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Go-21262d?style=flat-square&logo=go&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-21262d?style=flat-square&logo=java&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-21262d?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-
-**Frontend and mobile**
-<br/>
-<img src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Next.js-21262d?style=flat-square&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/React_Native-21262d?style=flat-square&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redux-21262d?style=flat-square&logo=redux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-21262d?style=flat-square&logo=tailwind-css&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vite-21262d?style=flat-square&logo=vite&logoColor=white"/>
-
-**Backend and databases**
-<br/>
-<img src="https://img.shields.io/badge/Node.js-21262d?style=flat-square&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-21262d?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/NestJS-21262d?style=flat-square&logo=nestjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-21262d?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-21262d?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-21262d?style=flat-square&logo=supabase&logoColor=white"/>
-
-**Cloud and DevOps**
-<br/>
-<img src="https://img.shields.io/badge/AWS-21262d?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-21262d?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-21262d?style=flat-square&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-21262d?style=flat-square&logo=github&logoColor=white"/>
+<table width="100%">
+  <tr>
+    <th align="left" valign="middle" width="200">Languages</th>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,go,py,java,cpp&theme=dark&perline=6" alt="TypeScript · JavaScript · Go · Python · Java · C++"/><br/><sub>TypeScript &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Go &nbsp;·&nbsp; Python &nbsp;·&nbsp; Java &nbsp;·&nbsp; C++</sub></td>
+  </tr>
+  <tr>
+    <th align="left" valign="middle" width="200">Frontend and mobile</th>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite&theme=dark&perline=5" alt="React · Next.js · React Native · Redux · Tailwind CSS · Vite"/><br/><sub>React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; React Native &nbsp;·&nbsp; Redux &nbsp;·&nbsp; Tailwind CSS &nbsp;·&nbsp; Vite</sub></td>
+  </tr>
+  <tr>
+    <th align="left" valign="middle" width="200">Backend and databases</th>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,mysql,supabase&theme=dark&perline=7" alt="Node.js · Express.js · NestJS · MongoDB · PostgreSQL · MySQL · Supabase"/><br/><sub>Node.js &nbsp;·&nbsp; Express.js &nbsp;·&nbsp; NestJS &nbsp;·&nbsp; MongoDB &nbsp;·&nbsp; PostgreSQL &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; Supabase</sub></td>
+  </tr>
+  <tr>
+    <th align="left" valign="middle" width="200">Cloud and DevOps</th>
+    <td><img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github&theme=dark&perline=5" alt="AWS · Docker · Vercel · Git · GitHub"/><br/><sub>AWS &nbsp;·&nbsp; Docker &nbsp;·&nbsp; Vercel &nbsp;·&nbsp; Git &nbsp;·&nbsp; GitHub</sub></td>
+  </tr>
+</table>
 
 ---
 
