@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/codecrafter071727/codecrafter071727/main/assets/header.svg" alt="Anshul Bhathija, Full-Stack and Mobile App Developer, Co-Founder of ScaleWithTech" width="100%"/>
+  <img src="https://raw.githubusercontent.com/codecrafter071727/codecrafter071727/main/assets/header.svg?v=2" alt="Anshul Bhathija, Full-Stack and Mobile App Developer, Co-Founder of ScaleWithTech" width="100%"/>
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/codecrafter071727/codecrafter071727/main/assets/stats.svg" alt="30+ projects delivered, 5 industries, 4 production mobile apps for one client, 10+ microservices, 500+ commits in a single month" width="100%"/>
+  <img src="https://raw.githubusercontent.com/codecrafter071727/codecrafter071727/main/assets/stats.svg?v=2" alt="30+ projects delivered, 5 industries, 4 production mobile apps for one client, 10+ microservices, 500+ commits in a single month" width="100%"/>
 </p>
 
 ---
