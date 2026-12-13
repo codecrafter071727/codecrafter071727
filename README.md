@@ -66,8 +66,8 @@ One accountable engineer from first commit to live release: architecture, backen
   <tr><td valign="top" nowrap>Nov 2026 – Present</td><td valign="top"><b><a href="https://goorderly.in">GoOrderly</a></b><br/><sub>Software Development Engineer · Freelance</sub></td><td valign="top">Restaurant ecosystem: POS, admin panel and backend built as one platform</td></tr>
   <tr><td valign="top" nowrap>Jul 2026 – Present</td><td valign="top"><b><a href="https://tokajofoods.com">Tokajo Foods</a></b><br/><sub>Software Engineer · Internship</sub></td><td valign="top">Food ordering and delivery platform: 4 connected apps for customers, restaurants, riders and operations</td></tr>
   <tr><td valign="top" nowrap>Jul 2026 – Present</td><td valign="top"><b><a href="https://scalewith.tech">ScaleWithTech</a></b><br/><sub>Co-Founder</sub></td><td valign="top">Product engineering studio for founders and businesses, with 30+ client projects delivered</td></tr>
-  <tr><td valign="top" nowrap>Jun – Sep 2026</td><td valign="top"><b>Webdesino</b><br/><sub>Back End Developer · Internship</sub></td><td valign="top">Complete backend of a trading platform in Go: option chains, market data, orders and transactions</td></tr>
-  <tr><td valign="top" nowrap>Jul – Sep 2025</td><td valign="top"><b>Sapphire</b><br/><sub>Full Stack Engineer · Internship</sub></td><td valign="top">Stock-broking platform: NSE and BSE market data, watchlists, charts, portfolio and orders in Next.js</td></tr>
+  <tr><td valign="top" nowrap>Jun – Sep 2026</td><td valign="top"><b><a href="https://webdesino.com">Webdesino</a></b><br/><sub>Back End Developer · Internship</sub></td><td valign="top">Complete backend of a trading platform in Go: option chains, market data, orders and transactions</td></tr>
+  <tr><td valign="top" nowrap>Jul – Sep 2025</td><td valign="top"><b><a href="https://sapphirebroking.com">Sapphire</a></b><br/><sub>Full Stack Engineer · Internship</sub></td><td valign="top">Stock-broking platform: NSE and BSE market data, watchlists, charts, portfolio and orders in Next.js</td></tr>
 </table>
 
 ---
