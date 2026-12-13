@@ -1,13 +1,31 @@
+<h1 align="center">Anshul Bhathija</h1>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/codecrafter071727/codecrafter071727/main/assets/header-v3.svg" alt="Anshul Bhathija, Full-Stack and Mobile App Developer, Co-Founder of ScaleWithTech. 30+ projects delivered, 5 industries, 4 mobile apps for one client, 10+ microservices, 500+ commits in a month." width="100%"/>
+  <b>Full-Stack &amp; Mobile App Developer</b> &nbsp;|&nbsp; Co-Founder, <a href="https://scalewith.tech">ScaleWithTech</a>
 </p>
 
 <p align="center">
-  <b><a href="https://anshulbhathija.dev">Portfolio</a></b> &nbsp;·&nbsp;
-  <b><a href="https://www.linkedin.com/in/anshulbhathija/">LinkedIn</a></b> &nbsp;·&nbsp;
-  <b><a href="mailto:anshulbhathija966@gmail.com">Email</a></b> &nbsp;·&nbsp;
-  <b><a href="https://scalewith.tech">ScaleWithTech</a></b>
+  I build web apps, mobile apps and backends for founders and businesses,<br/>
+  and take them from idea to production.
 </p>
+
+<p align="center">
+  <a href="https://anshulbhathija.dev">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/anshulbhathija/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:anshulbhathija966@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  Available for freelance projects and senior remote roles.
+</p>
+
+<div align="center">
+
+| 30+ | 5 | 4 | 10+ | 500+ |
+| :---: | :---: | :---: | :---: | :---: |
+| projects delivered | industries served | mobile apps for one client | microservices shipped | commits in a month |
+
+</div>
 
 ---
 
