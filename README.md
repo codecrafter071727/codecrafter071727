@@ -42,39 +42,36 @@
 
 ## What I do
 
-| Area | What I build |
-| --- | --- |
-| **Web products** | SaaS platforms, dashboards and client websites in Next.js, React and Node.js |
-| **Mobile apps** | Android and iOS apps in React Native, built to production standard |
-| **Backends and systems** | APIs, real-time services and trading-grade backends in Node.js and Go |
-| **Business tools** | Admin panels, POS and internal operations tools that run the day-to-day |
+<table width="100%">
+  <tr><th align="left" width="200" valign="top">Web products</th><td>SaaS platforms, dashboards and client websites in Next.js, React and Node.js</td></tr>
+  <tr><th align="left" width="200" valign="top">Mobile apps</th><td>Android and iOS apps in React Native, built to production standard</td></tr>
+  <tr><th align="left" width="200" valign="top">Backends and systems</th><td>APIs, real-time services and trading-grade backends in Node.js and Go</td></tr>
+  <tr><th align="left" width="200" valign="top">Business tools</th><td>Admin panels, POS and internal operations tools that run the day-to-day</td></tr>
+</table>
 
-**One accountable engineer from first commit to live release:** architecture, backend, payments, admin, mobile and deployment. I also co-founded **[ScaleWithTech](https://scalewith.tech)**, a studio that builds websites, apps and business systems for clients worldwide.
-
-**Currently open to** freelance projects and senior remote full-stack or mobile roles. If you have something to build, [email me](mailto:anshulbhathija966@gmail.com) and I'll reply with a scope and plan.
+One accountable engineer from first commit to live release: architecture, backend, payments, admin, mobile and deployment.
 
 ---
 
-## What I've built
+## Client work
 
-| Project | What it is |
-| --- | --- |
-| **[GoOrderly](https://goorderly.in)** | Complete restaurant ecosystem: POS, admin panel and backend built to work as one system |
-| **Milcki Marte** | Digital platform for a grocery brand: customer apps, backend systems and internal ops tools |
-| **[Tokajo Foods](https://tokajofoods.com)** | Four production mobile apps for a food ordering and delivery business |
-| **Webdesino** | Low-latency trading backend in Go, handling real-time market data and order flow |
-| **Sapphire Broking** | Full-stack systems for a live stock-broking and trading platform |
-| **[ScaleWithTech](https://scalewith.tech)** | Product studio I co-founded: websites, apps and business systems for clients worldwide |
+<table width="100%">
+  <tr><th align="left" width="200" valign="top"><a href="https://goorderly.in">GoOrderly</a></th><td>Complete restaurant ecosystem: POS, admin panel and backend built to work as one system</td></tr>
+  <tr><th align="left" width="200" valign="top">Milcki Marte</th><td>Digital platform for a grocery brand: customer apps, backend systems and internal ops tools</td></tr>
+  <tr><th align="left" width="200" valign="top"><a href="https://tokajofoods.com">Tokajo Foods</a></th><td>Four production mobile apps for a food ordering and delivery business</td></tr>
+  <tr><th align="left" width="200" valign="top">Webdesino</th><td>Low-latency trading backend in Go, handling real-time market data and order flow</td></tr>
+  <tr><th align="left" width="200" valign="top">Sapphire Broking</th><td>Full-stack systems for a live stock-broking and trading platform</td></tr>
+  <tr><th align="left" width="200" valign="top"><a href="https://scalewith.tech">ScaleWithTech</a></th><td>Product studio I co-founded: websites, apps and business systems for clients worldwide</td></tr>
+</table>
 
 ---
 
-## Featured projects
+## My own products
 
-### [InterviewAI](https://interview-bit-app.vercel.app/) · AI mock interview platform
-Resume-based interview questions, voice interviews and detailed feedback reports.
-
-### [ATS Checker](https://ats.vishu.app/) · AI resume and LinkedIn ATS scanner
-Simulates multiple applicant tracking systems, with resume scoring, skill-gap analysis, a LinkedIn scanner and a job tracker.
+<table width="100%">
+  <tr><th align="left" width="200" valign="top"><a href="https://interview-bit-app.vercel.app/">InterviewAI</a></th><td>AI mock interview platform: resume-based questions, voice interviews and detailed feedback reports</td></tr>
+  <tr><th align="left" width="200" valign="top"><a href="https://ats.vishu.app/">ATS Checker</a></th><td>AI resume and LinkedIn scanner: simulates multiple applicant tracking systems, with resume scoring, skill-gap analysis and a job tracker</td></tr>
+</table>
 
 ---
 
