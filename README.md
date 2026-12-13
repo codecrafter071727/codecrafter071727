@@ -1,31 +1,42 @@
-<h1 align="center">Anshul Bhathija</h1>
+<h1 align="center">I build products from first commit to live release.</h1>
 
 <p align="center">
-  <b>Full-Stack &amp; Mobile App Developer</b> &nbsp;|&nbsp; Co-Founder, <a href="https://scalewith.tech">ScaleWithTech</a>
+  Full-stack &amp; mobile developer &nbsp;·&nbsp; 30+ projects delivered &nbsp;·&nbsp; Co-Founder, ScaleWithTech
 </p>
 
 <p align="center">
-  I build web apps, mobile apps and backends for founders and businesses,<br/>
-  and take them from idea to production.
+  <a href="https://anshulbhathija.dev"><img src="https://img.shields.io/badge/Portfolio-anshulbhathija.dev-21262d?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/anshulbhathija/"><img src="https://img.shields.io/badge/LinkedIn-anshulbhathija-21262d?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:anshulbhathija966@gmail.com"><img src="https://img.shields.io/badge/Email-anshulbhathija966@gmail.com-21262d?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://scalewith.tech"><img src="https://img.shields.io/badge/ScaleWithTech-scalewith.tech-21262d?style=flat-square" alt="ScaleWithTech"/></a>
 </p>
 
-<p align="center">
-  <a href="https://anshulbhathija.dev">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/anshulbhathija/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:anshulbhathija966@gmail.com">Email</a>
-</p>
-
-<p align="center">
-  Available for freelance projects and senior remote roles.
-</p>
-
-<div align="center">
-
-| 30+ | 5 | 4 | 10+ | 500+ |
-| :---: | :---: | :---: | :---: | :---: |
-| projects delivered | industries served | mobile apps for one client | microservices shipped | commits in a month |
-
-</div>
+<table align="center">
+  <tr>
+    <td valign="top">
+      <table>
+        <tr><th align="left">building at</th><td>ScaleWithTech (co-founder)</td></tr>
+        <tr><th align="left">freelance</th><td>SDE at GoOrderly</td></tr>
+        <tr><th align="left">studying</th><td>B.Tech CSE, Bennett University</td></tr>
+        <tr><th align="left">based in</th><td>Greater Noida, India</td></tr>
+        <tr><th align="left">open to</th><td>freelance projects &nbsp;·&nbsp; senior remote roles</td></tr>
+        <tr><th align="left">focused on</th><td>Next.js &nbsp;·&nbsp; React Native &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; Go</td></tr>
+      </table>
+    </td>
+    <td valign="top">
+      <table>
+        <tr>
+          <td align="center" width="150"><h3>30+</h3><sub>projects delivered</sub></td>
+          <td align="center" width="150"><h3>5</h3><sub>industries served</sub></td>
+        </tr>
+        <tr>
+          <td align="center" width="150"><h3>4</h3><sub>mobile apps for<br/>one client</sub></td>
+          <td align="center" width="150"><h3>10+</h3><sub>microservices<br/>shipped</sub></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
 ---
 
