@@ -1,15 +1,12 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/codecrafter071727/codecrafter071727/main/assets/header-flat.svg" alt="Anshul Bhathija, Full-Stack and Mobile App Developer, Co-Founder of ScaleWithTech" width="100%"/>
+  <img src="https://raw.githubusercontent.com/codecrafter071727/codecrafter071727/main/assets/header-v3.svg" alt="Anshul Bhathija, Full-Stack and Mobile App Developer, Co-Founder of ScaleWithTech. 30+ projects delivered, 5 industries, 4 mobile apps for one client, 10+ microservices, 500+ commits in a month." width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://anshulbhathija.dev"><img src="https://img.shields.io/badge/Portfolio-anshulbhathija.dev-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/anshulbhathija/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:anshulbhathija966@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/codecrafter071727/codecrafter071727/main/assets/stats-flat.svg" alt="30+ projects delivered, 5 industries, 4 production mobile apps for one client, 10+ microservices, 500+ commits in a single month" width="100%"/>
+  <b><a href="https://anshulbhathija.dev">Portfolio</a></b> &nbsp;·&nbsp;
+  <b><a href="https://www.linkedin.com/in/anshulbhathija/">LinkedIn</a></b> &nbsp;·&nbsp;
+  <b><a href="mailto:anshulbhathija966@gmail.com">Email</a></b> &nbsp;·&nbsp;
+  <b><a href="https://scalewith.tech">ScaleWithTech</a></b>
 </p>
 
 ---
@@ -56,39 +53,39 @@ Simulates multiple applicant tracking systems, with resume scoring, skill-gap an
 
 **Languages**
 <br/>
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Go-21262d?style=flat-square&logo=go&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-21262d?style=flat-square&logo=java&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-21262d?style=flat-square&logo=c%2B%2B&logoColor=white"/>
 
 **Frontend and mobile**
 <br/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/Next.js-21262d?style=flat-square&logo=next.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/React_Native-21262d?style=flat-square&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redux-21262d?style=flat-square&logo=redux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-21262d?style=flat-square&logo=tailwind-css&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vite-21262d?style=flat-square&logo=vite&logoColor=white"/>
 
 **Backend and databases**
 <br/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-21262d?style=flat-square&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-21262d?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/NestJS-21262d?style=flat-square&logo=nestjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-21262d?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-21262d?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-21262d?style=flat-square&logo=supabase&logoColor=white"/>
 
 **Cloud and DevOps**
 <br/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-21262d?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-21262d?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-21262d?style=flat-square&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-21262d?style=flat-square&logo=github&logoColor=white"/>
 
 ---
 
