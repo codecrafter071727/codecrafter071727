@@ -5,11 +5,13 @@
 </p>
 
 <p align="center">
-  <a href="https://anshulbhathija.dev"><img src="https://img.shields.io/badge/Portfolio-anshulbhathija.dev-21262d?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/anshulbhathija/"><img src="https://img.shields.io/badge/LinkedIn-anshulbhathija-21262d?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:anshulbhathija966@gmail.com"><img src="https://img.shields.io/badge/Email-anshulbhathija966@gmail.com-21262d?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://scalewith.tech"><img src="https://img.shields.io/badge/ScaleWithTech-scalewith.tech-21262d?style=flat-square" alt="ScaleWithTech"/></a>
+  <a href="https://anshulbhathija.dev"><img src="https://img.shields.io/badge/Portfolio-21262d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/anshulbhathija/"><img src="https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:anshulbhathija966@gmail.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://scalewith.tech"><img src="https://img.shields.io/badge/ScaleWithTech-21262d?style=for-the-badge" alt="ScaleWithTech"/></a>
 </p>
+
+<br/>
 
 <table align="center">
   <tr>
@@ -26,17 +28,21 @@
     <td valign="top">
       <table>
         <tr>
-          <td align="center" width="150"><h3>30+</h3><sub>projects delivered</sub></td>
-          <td align="center" width="150"><h3>5</h3><sub>industries served</sub></td>
+          <td align="center" width="160"><h2>30+</h2><sub>projects delivered</sub><br/><br/></td>
+          <td align="center" width="160"><h2>5</h2><sub>industries served</sub><br/><br/></td>
         </tr>
         <tr>
-          <td align="center" width="150"><h3>4</h3><sub>mobile apps for<br/>one client</sub></td>
-          <td align="center" width="150"><h3>10+</h3><sub>microservices<br/>shipped</sub></td>
+          <td align="center" width="160"><h2>4</h2><sub>mobile apps for<br/>one client</sub><br/><br/></td>
+          <td align="center" width="160"><h2>10+</h2><sub>microservices<br/>shipped</sub><br/><br/></td>
         </tr>
       </table>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,express,go,mongodb,postgres,docker,aws&theme=dark&perline=10" alt="Next.js, React, TypeScript, Node.js, Express, Go, MongoDB, PostgreSQL, Docker, AWS"/>
+</p>
 
 ---
 
