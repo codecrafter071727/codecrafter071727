@@ -18,7 +18,7 @@
     <td valign="top">
       <table>
         <tr><th align="left">building at</th><td>ScaleWithTech (co-founder)</td></tr>
-        <tr><th align="left">freelance</th><td>SDE at GoOrderly</td></tr>
+        <tr><th align="left">contact</th><td><a href="tel:+918815918808">+91 88159 18808</a></td></tr>
         <tr><th align="left">studying</th><td>B.Tech CSE, Bennett University</td></tr>
         <tr><th align="left">based in</th><td>Greater Noida, India</td></tr>
         <tr><th align="left">open to</th><td>freelance projects &nbsp;·&nbsp; senior remote roles</td></tr>
@@ -135,6 +135,7 @@ If you have a product that needs building, or you're hiring for a full-stack or 
 
 <table>
   <tr><th align="left">Email</th><td><a href="mailto:anshulbhathija966@gmail.com">anshulbhathija966@gmail.com</a></td></tr>
+  <tr><th align="left">Phone</th><td><a href="tel:+918815918808">+91 88159 18808</a></td></tr>
   <tr><th align="left">LinkedIn</th><td><a href="https://www.linkedin.com/in/anshulbhathija/">linkedin.com/in/anshulbhathija</a></td></tr>
   <tr><th align="left">Portfolio</th><td><a href="https://anshulbhathija.dev">anshulbhathija.dev</a></td></tr>
 </table>
