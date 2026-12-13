@@ -1,31 +1,49 @@
-<h1 align="center">Hi, I'm Anshul Bhathija</h1>
+<h1 align="center">Anshul Bhathija</h1>
+
+<h3 align="center">Full-Stack & Mobile App Developer &nbsp;·&nbsp; Co-Founder, ScaleWithTech</h3>
 
 <p align="center">
-  <b>Co-Founder @ ScaleWithTech &nbsp;|&nbsp; Full-Stack & Mobile App Developer</b><br/>
-  I build web and mobile products end to end, from architecture and backend to admin tools, apps and deployment.
+  I build web apps, mobile apps and backends for founders and businesses,<br/>
+  and take them from idea to production.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Senior%20Remote%20Roles-2ea44f?style=for-the-badge" alt="Open to freelance and senior remote roles"/>
 </p>
 
 <p align="center">
   <a href="https://anshulbhathija.dev"><img src="https://img.shields.io/badge/Portfolio-anshulbhathija.dev-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/anshulbhathija/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:anshulbhathija966@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:anshulbhathija966@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://scalewith.tech"><img src="https://img.shields.io/badge/ScaleWithTech-scalewith.tech-111111?style=for-the-badge" alt="ScaleWithTech"/></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20freelance%20%26%20senior%20remote%20roles-2ea44f?style=flat-square" alt="Open to work"/>
-  <img src="https://img.shields.io/badge/Projects%20delivered-30%2B-blue?style=flat-square" alt="30+ projects delivered"/>
-</p>
+<br/>
+
+<table align="center">
+  <tr>
+    <td align="center" width="170"><h2>30+</h2>projects delivered<br/>for clients</td>
+    <td align="center" width="170"><h2>5</h2>industries<br/>food-tech, retail,<br/>trading, healthcare, AI</td>
+    <td align="center" width="170"><h2>4</h2>production mobile<br/>apps for one client</td>
+    <td align="center" width="170"><h2>10+</h2>microservices<br/>built and shipped</td>
+    <td align="center" width="170"><h2>500+</h2>commits in a<br/>single month</td>
+  </tr>
+</table>
 
 ---
 
-## About
+## What I do
 
-I'm a full-stack and mobile developer who has delivered **30+ projects for clients** across food-tech, retail, trading and healthcare. I own the product from the first commit to the live release: architecture, backend, payments, admin panels, mobile apps and deployment.
+| | |
+| --- | --- |
+| **Web products** | SaaS platforms, dashboards and client websites in Next.js, React and Node.js |
+| **Mobile apps** | Android and iOS apps in React Native, built to production standard |
+| **Backends and systems** | APIs, real-time services and trading-grade backends in Node.js and Go |
+| **Business tools** | Admin panels, POS and internal operations tools that run the day-to-day |
 
-I also co-founded **[ScaleWithTech](https://scalewith.tech)**, a studio that builds websites, applications and business systems for clients worldwide.
+**One accountable engineer from first commit to live release:** architecture, backend, payments, admin, mobile and deployment. I also co-founded **[ScaleWithTech](https://scalewith.tech)**, a studio that builds websites, apps and business systems for clients worldwide.
 
-I'm currently open to **freelance projects** and **senior remote full-stack / mobile engineering roles**.
+**Currently open to** freelance projects and senior remote full-stack or mobile roles. If you have something to build, [email me](mailto:anshulbhathija966@gmail.com) and I'll reply with a scope and plan.
 
 ---
 
