@@ -50,16 +50,6 @@ Resume-based interview questions, voice interviews and detailed feedback reports
 ### [ATS Checker](https://ats.vishu.app/) · AI resume and LinkedIn ATS scanner
 Simulates multiple applicant tracking systems, with resume scoring, skill-gap analysis, a LinkedIn scanner and a job tracker.
 
-### [AWS Route 53 Clone](https://route53-gamma.vercel.app/) · Next.js, TypeScript, FastAPI
-Hosted zone and DNS record management with search, filtering, pagination and an AWS-style interface.
-[Source code](https://github.com/codecrafter071727/Scaler-Route53Clone-Assignment-)
-
-### [Prescripto](https://github.com/codecrafter071727/prescripto-full-stack) · Healthcare booking platform
-Doctor appointments, prescriptions and role-based access for doctors and patients. MERN stack with JWT auth.
-
-### [City Care](https://city-care.vercel.app/) · Healthcare services platform
-Doctors and essential services in one place, with real-time bed availability, an emergency button and a symptom checker. React, Tailwind, Node.js and Mongoose.
-
 ---
 
 ## Tech stack
